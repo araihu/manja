@@ -22,7 +22,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
 	github.com/g4s8/envdoc v1.12.0 // indirect
 	github.com/getkin/kin-openapi v0.153.0 // indirect
-	github.com/go-openapi/jsonpointer v1.0.3 // indirect
+	github.com/go-openapi/jsonpointer v1.0.4 // indirect
 	github.com/gobwas/glob v1.0.0 // indirect
 	github.com/gofrs/flock v0.13.1 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
