@@ -17,7 +17,7 @@ require (
 	github.com/testcontainers/testcontainers-go/modules/forgejo v0.45.0
 	github.com/yuin/goldmark v1.8.7
 	golang.org/x/net v0.63.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/text v0.44.0
 	gopkg.in/yaml.v3 v3.0.1
 )
