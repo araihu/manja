@@ -1,6 +1,6 @@
 module github.com/araihu/manja/site
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/araihu/manja v0.0.0
